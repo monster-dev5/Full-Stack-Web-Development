@@ -17,4 +17,4 @@ Assistant Professor, CSE
 Graphic Era Deemed To Be University
 Dehradun, Uttarakhand
 
-To visit my Linkedin Profile click here - https://www.linkedin.com/in/deepak-uniyal-592b7545/
+If you have some question with this project, feel free to reach out.
